@@ -1,0 +1,119 @@
+# # Para selecionar tudo cntrl A
+# # Para colocar tudo em comentário cntrl + ;
+
+# # If : O if é usado para executar um bloco de código somente se uma condição for verdadeira
+# Exemplo: idade = 20
+
+# if idade >= 18:
+#     print("Pode entrar")
+
+
+
+
+
+
+
+
+
+#   Else:
+   
+#     # O else é o “caso contrário”.
+
+# idade = 16
+
+# if idade >= 18:
+#     print("Pode entrar")
+# else:
+#     print("Entrada negada")
+
+
+# # Se o if for falso → entra no else
+
+
+
+
+
+
+
+
+
+
+# Elif:
+#     #  Serve para testar múltiplas condições
+
+# nota = 7
+
+# if nota >= 9:
+#     print("Excelente")
+# elif nota >= 6:
+#     print("Aprovado")
+# else:
+#     print("Reprovado")
+
+
+
+
+
+
+
+# input
+
+# nome = input("Digite seu nome: ")
+# print(nome)
+
+# # Agora se for usar o input para numero,coloque o int
+   
+#     idade = int(input("Idade: "))
+
+
+
+
+
+
+
+
+# for
+
+#     # É um loop usado para repetir um bloco de código várias vezes.
+
+# for i in range(1, 6):
+#     print(i)
+
+
+# # O que acontece:
+# # i assume valores: 1, 2, 3, 4, 5
+# # O bloco roda uma vez para cada valor
+
+
+
+
+
+# Range:
+
+# range()
+
+# # Define uma sequência de números.
+
+# range(1, 6)
+
+# Gera:
+# 1, 2, 3, 4, 5
+
+# # Estrutura:
+# range(início, fim)
+
+
+
+
+
+
+
+
+# sleep()
+
+# # Faz o programa pausar por alguns segundos.
+
+# from time import sleep
+
+# sleep(3)
+
